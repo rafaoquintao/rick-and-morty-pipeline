@@ -1,0 +1,7 @@
+2026-04-21 19:35:02,453 - INFO - Successfully fetched data from https://rickandmortyapi.com/api/character
+2026-04-21 19:35:02,486 - INFO - Raw data succesfully saved to data/rick_and_morty_raw.json
+2026-04-21 19:35:02,492 - INFO - Data successfully transformed into DataFrame
+2026-04-21 19:35:02,500 - INFO - Columns kept: ['id', 'name', 'status', 'species', 'gender', 'origin']
+2026-04-21 19:35:02,503 - INFO - Origin column successfully extracted
+2026-04-21 19:35:02,515 - INFO - Missing values filled with "Unknown"
+2026-04-21 19:35:02,762 - INFO - Data successfully saved to data/processed/rick_and_morty_characters.parquet
